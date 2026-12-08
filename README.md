@@ -4,7 +4,7 @@ I build small **Python tools, Telegram bots and practical automations**.
 
 🌐 **Portfolio:** [w1zxt.github.io](https://w1zxt.github.io/)  
 🛠️ **Services:** [What I can help with](https://w1zxt.github.io/services.html)  
-💬 **Contact:** [Telegram](https://t.me/w1zxt1)
+💬 **Project request:** [Open a GitHub request](https://github.com/w1zxt/w1zxt.github.io/issues/new?template=project-request.yml)
 
 ## Selected projects
 
@@ -25,4 +25,4 @@ The repositories above are independent demonstration projects. They are open-sou
 
 ---
 
-*Have a small task or an idea to automate? [Get in touch](https://t.me/w1zxt1).*
+*Have a small task or an idea to automate? [Open a project request](https://github.com/w1zxt/w1zxt.github.io/issues/new?template=project-request.yml).*
