@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey, I'm w1zxt 👋
 
-<!--
-**w1zxt/w1zxt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build small **Python tools, Telegram bots and practical automations**.
 
-Here are some ideas to get you started:
+🌐 **Portfolio:** [w1zxt.github.io](https://w1zxt.github.io/)  
+🛠️ **Services:** [What I can help with](https://w1zxt.github.io/services.html)  
+💬 **Contact:** [Telegram](https://t.me/w1zxt1)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [CSVFixer](https://github.com/w1zxt/csvfixer) | Cleans CSV/XLSX files and creates reports | Python, Pandas, Streamlit |
+| [Minecraft Config Doctor](https://github.com/w1zxt/minecraft-config-doctor) | Checks Minecraft plugin YAML configs | Python, PyYAML |
+| [Telegram Order Bot](https://github.com/w1zxt/telegram-order-bot) | Demo storefront with catalog, cart and admin flow | Python, aiogram, SQLite |
+
+## What I work on
+
+- Python scripts and file processing
+- Telegram bots and notifications
+- CSV / Excel automation
+- Minecraft plugin configuration checks
+
+The repositories above are independent demonstration projects. They are open-source examples, not claims of paid client work.
+
+---
+
+*Have a small task or an idea to automate? [Get in touch](https://t.me/w1zxt1).*
